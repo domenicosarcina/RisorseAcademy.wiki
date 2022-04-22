@@ -15,4 +15,6 @@ Norma nell'implementazione di ReactJS, gestisce il rendering dell'UI tramite il 
 
 ### Server-side
 
+![schema](https://asperbrothers.com/wp-content/uploads/2021/07/ssr.png)
+
 Come ReactJS Client-side ma in aggiunta è possibile comunicare con il server anche dopo il 'caricamento completato' della pagina.
