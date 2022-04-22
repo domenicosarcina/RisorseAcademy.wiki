@@ -8,3 +8,11 @@
 + Documentazione ufficiale : [Primi passi](https://it.reactjs.org/docs/getting-started.html)
 
 + Ambiente di sviluppo : [Tool-chain custom Setup](https://medium.com/@JedaiSaboteur/creating-a-react-app-from-scratch-f3c693b84658)
+
+### Client-side 
+
+Norma nell'implementazione di ReactJS, gestisce il rendering dell'UI tramite il paradigma MODELLO - VISTA - SESSIONE.
+
+### Server-side
+
+Come ReactJS Client-side ma in aggiunta è possibile comunicare con il server anche dopo il 'caricamento completato' della pagina.
