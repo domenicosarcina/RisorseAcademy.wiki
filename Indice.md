@@ -1,3 +1,3 @@
 # Indice 
 
-+ [React] (/domenicosarcina/RisorseAcademy/wiki/React)
++ [React](/domenicosarcina/RisorseAcademy/wiki/React)
