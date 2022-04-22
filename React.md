@@ -6,8 +6,8 @@
 ## ReactJs
 
 + Documentazione ufficiale : [Primi passi](https://it.reactjs.org/docs/getting-started.html)
-
 + Ambiente di sviluppo : [Tool-chain custom Setup](https://medium.com/@JedaiSaboteur/creating-a-react-app-from-scratch-f3c693b84658)
++ Guida pratica : [Tutorial](https://react-tutorial.app/)
 
 ### Client-side 
 
