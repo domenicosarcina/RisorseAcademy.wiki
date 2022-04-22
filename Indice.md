@@ -1,8 +1,8 @@
 # Persistance
-+ [JDBC]() (Driver)
-+ [JPA]() (API)
-  + [Hibernate]() (ORM)
-+ [DAO]() (approccio)
++ [JDBC] (Driver)
++ [JPA] (API)
+  + [Hibernate] (ORM)
++ [DAO] (approccio)
 
 # Web App
 
