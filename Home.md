@@ -1,3 +1,0 @@
-### Indice 
-
-+ [React](/wiki/React)
