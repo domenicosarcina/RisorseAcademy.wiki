@@ -1,7 +1,7 @@
 # ReactJs VS ReactNative
 
-- ReactJs : Libreria JavaScript (front/back-end) 
-- React Native : Framework per l'implementazione di app cross-platform
+- **ReactJs** : Libreria JavaScript (front/back-end) 
+- **React Native** : Framework per l'implementazione di app cross-platform
 
 ## ReactJs
 
