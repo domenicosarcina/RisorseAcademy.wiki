@@ -5,6 +5,6 @@
 
 ## ReactJs
 
-[Primi passi [official]](https://it.reactjs.org/docs/getting-started.html)
++ Documentazione ufficiale : [Primi passi](https://it.reactjs.org/docs/getting-started.html)
 
-[Tool-chain custom Setup](https://medium.com/@JedaiSaboteur/creating-a-react-app-from-scratch-f3c693b84658)
++ Ambiente di sviluppo : [Tool-chain custom Setup](https://medium.com/@JedaiSaboteur/creating-a-react-app-from-scratch-f3c693b84658)
